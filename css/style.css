@@ -1,0 +1,10 @@
+body{
+    background-color: #b9820a;
+    background-image: radial-gradient(#7a2701);
+}
+.t{
+    color: #0c0101;
+    font-size: 60px;
+    text-decoration: line-through;
+    text-align: center;
+}
