@@ -28,3 +28,18 @@ body{
     background-color: #272727;
     height: 750px;
 }
+.l_a{
+    background-color: #313131;
+    height: 250px;
+    margin: 15px;
+}
+.m_a{
+    background-color: #272727;
+    height: 250px;
+    margin: 15px;
+}
+.r_a{
+    background-color: #181818;
+    height: 250px;
+    margin: 15px;
+}
